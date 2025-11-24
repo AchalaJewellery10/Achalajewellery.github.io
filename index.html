@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Achala Jewellery | Luxury & Minimal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Achala Jewellery – luxury & minimal rings and necklaces in 925 silver and 10K/14K/18K gold with moissanite and lab-grown diamonds. Worldwide shipping.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0b0c;
+      --bg-soft: #151517;
+      --bg-soft-2: #1d1d20;
+      --accent: #f5d19b;
+      --accent-soft: rgba(245, 209, 155, 0.08);
+      --text: #f7f7f8;
+      --muted: #a9a9b5;
+      --border: #2a2a30;
+      --error: #ff4f4f;
+      --radius-xl: 24px;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow-soft: 0 18px 45px rgba(0,0,0,0.7);
+      --shadow-subtle: 0 12px 30px rgba(0,0,0,0.45);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: radial-gradient(circle at top, #20202a 0, #050508 55%, #020203 100%);
+      color: var(--text);
+      font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .page {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+    }
+
+    /* Top notification */
+    .top-bar {
+      background: linear-gradient(90deg, rgba(245, 209, 155, 0.12), rgba(245, 209, 155, 0));
+      border-radius: 999px;
+      border: 1px solid rgba(245, 209, 155, 0.35);
+      padding: 6px 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .top-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #fff, #f5d19b 60%, #b3823b 100%);
+      box-shadow: 0 0 12px rgba(245, 209, 155, 0.9);
+    }
+
+    .top-pill {
+      padding: 2px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(245, 209, 155, 0.5);
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 32px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 20%, #fdf5e4 0, #f5d19b 45%, #b8813f 100%);
+      border: 1px solid rgba(255,255,255,0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 22px rgba(0,0,0,0.9);
+    }
+
+    .brand-mark span {
+      font-family: "Playfair Display", serif;
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: 0.06em;
+      color: #1a1206;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .brand-name {
+      font-family: "Playfair Display", serif;
+      font-size: 18px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .brand-tagline {
+      font-size: 12px;
+      color: var(--muted);
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .header-pill {
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      padding: 6px 14px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      background: linear-gradient(135deg, rgba(255,255,255,0.05), rgba(0,0,0,0.55));
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .header-pill span {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--muted);
+    }
+
+    .header-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, #fff, #75f5c7 55%, #19a46b 100%);
+      box-shadow: 0 0 12px rgba(116, 245, 200, 0.8);
+    }
+
+    /* Hero section */
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+      gap: 30px;
+      background: radial-gradient(circle at top left, #1a1a22 0, #050507 55%, #020203 100%);
+      border-radius: var(--radius-xl);
+      padding: 26px 24px 24px;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at top right, rgba(245, 209, 155, 0.18), transparent 55%);
+      opacity: 0.8;
+      pointer-events: none;
+    }
+
+    .hero-left,
+    .hero-right {
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-subtitle {
+      font-size: 12px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .hero-title {
+      font-family: "Playfair Display", serif;
+      font-size: clamp(32px, 3.2vw, 38px);
+      line-height: 1.08;
+      margin-bottom: 12px;
+    }
+
+    .hero-title span {
+      background: linear-gradient(120deg, #fdf5e4, #f5d19b, #f7bb68);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-text {
+      font-size: 14px;
+      color: var(--muted);
+      max-width: 420px;
+      margin-bottom: 18px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .hero-badge {
+      font-size: 11px;
+      padding: 6px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(245, 209, 155, 0.45);
+      background: radial-gradient(circle at top left, rgba(245, 209, 155, 0.15), rgba(5,5,7,0.9));
+      color: var(--muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-badge strong {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 16px;
+    }
+
+    .btn-primary {
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: none;
+      outline: none;
+      font-size: 13px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      cursor: pointer;
+      background: linear-gradient(135deg, #fdf5e4, #f5d19b, #e9b26e);
+      color: #2b1604;
+      box-shadow: 0 12px 35px rgba(0,0,0,0.75);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-1px);
+      filter: brightness(1.05);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.9);
+    }
+
+    .btn-ghost {
+      padding: 9px 16px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.12);
+      background: rgba(5,5,8,0.75);
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-ghost:hover {
+      background: rgba(12,12,18,0.9);
+      border-color: rgba(245, 209, 155, 0.45);
+      transform: translateY(-1px);
+    }
+
+    .btn-ghost span.icon {
+      font-size: 16px;
+    }
+
+    .hero-note {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .hero-note strong {
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    /* Hero right: mock product card */
+    .hero-card {
+      background: radial-gradient(circle at top, #2b2521 0, #120e0d 45%, #050305 100%);
+      border-radius: var(--radius-xl);
+      padding: 16px;
+      border: 1px solid rgba(255,255,255,0.04);
+      box-shadow: var(--shadow-soft);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .hero-card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .hero-card-chip {
+      padding: 4px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(245, 209, 155, 0.5);
+      background: rgba(0,0,0,0.4);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-card-chip-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 30% 30%, #fff, #f5d19b 60%, #b3823b 100%);
+    }
+
+    .hero-product-frame {
+      border-radius: 18px;
+      background: radial-gradient(circle at top, #3a3129 0, #171010 40%, #050305 100%);
+      border: 1px solid rgba(245,209,155,0.24);
+      padding: 16px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-product-highlight {
+      position: absolute;
+      inset: -12%;
+      background: radial-gradient(circle at 40% 0, rgba(255,255,255,0.25), transparent 55%);
+      opacity: 0.7;
+      pointer-events: none;
+    }
+
+    .hero-ring-placeholder {
+      border-radius: 999px;
+      border: 1px solid rgba(245,209,155,0.4);
+      padding: 14px 18px;
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      background: radial-gradient(circle at top, rgba(245,209,155,0.12), rgba(0,0,0,0.92));
+      box-shadow: 0 18px 40px rgba(0,0,0,0.9);
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-ring-gem {
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 20%, #ffffff 0, #fdf3e1 25%, #f4d09b 50%, #b6803e 80%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.9);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-ring-gem::after {
+      content: "";
+      position: absolute;
+      inset: 18%;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.7);
+      opacity: 0.8;
+    }
+
+    .hero-ring-info {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .hero-ring-name {
+      font-size: 13px;
+      font-weight: 500;
+    }
+
+    .hero-ring-meta {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .hero-ring-price {
+      font-size: 13px;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .hero-card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .hero-mini-metrics {
+      display: flex;
+      gap: 14px;
+    }
+
+    .hero-mini-metric strong {
+      display: block;
+      font-size: 12px;
+      color: var(--accent);
+    }
+
+    .hero-mini-metric span {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+    }
+
+    .hero-secure {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .hero-secure-badge {
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      border: 1px solid rgba(245,209,155,0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9px;
+    }
+
+    /* Section header */
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .section-title {
+      font-size: 16px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+
+    .section-subtitle {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Collections */
+    .collections {
+      margin-bottom: 38px;
+    }
+
+    .collection-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .collection-card {
+      background: radial-gradient(circle at top left, #232027 0, #101013 55%, #050507 100%);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255,255,255,0.04);
+      padding: 14px;
+      box-shadow: var(--shadow-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-height: 160px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .collection-label {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .collection-name {
+      font-family: "Playfair Display", serif;
+      font-size: 16px;
+      margin-bottom: 6px;
+    }
+
+    .collection-text {
+      font-size: 12px;
+      color: var(--muted);
+      max-width: 240px;
+    }
+
+    .collection-tag {
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      border-radius: 999px;
+      border: 1px solid rgba(245,209,155,0.4);
+      padding: 4px 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+      color: var(--accent);
+    }
+
+    .collection-tag-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, #fff, #f5d19b 60%, #b3823b 100%);
+    }
+
+    .collection-placeholder {
+      position: absolute;
+      right: -14px;
+      bottom: -18px;
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      border: 1px dashed rgba(245,209,155,0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 9px;
+      text-align: center;
+      padding: 10px;
+      color: var(--muted);
+      opacity: 0.68;
+    }
+
+    /* Featured products */
+    .featured {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.95fr);
+      gap: 18px;
+      margin-bottom: 40px;
+    }
+
+    .featured-main {
+      background: radial-gradient(circle at top left, #222028 0, #101016 50%, #050507 100%);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255,255,255,0.05);
+      padding: 16px 16px 14px;
+      box-shadow: var(--shadow-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .featured-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .featured-kicker {
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--accent);
+    }
+
+    .featured-title {
+      font-family: "Playfair Display", serif;
+      font-size: 18px;
+      margin: 3px 0 4px;
+    }
+
+    .featured-text {
+      font-size: 12px;
+      color: var(--muted);
+      max-width: 430px;
+    }
+
+    .featured-gallery {
+      margin-top: 8px;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 8px;
+      align-items: stretch;
+    }
+
+    .featured-photo-main,
+    .featured-photo-side,
+    .featured-photo-stack {
+      border-radius: 18px;
+      border: 1px dashed rgba(245,209,155,0.5);
+      font-size: 10px;
+      color: var(--muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px;
+      background: rgba(0,0,0,0.35);
+    }
+
+    .featured-photo-main {
+      min-height: 150px;
+    }
+
+    .featured-photo-side {
+      min-height: 75px;
+    }
+
+    .featured-photo-stack {
+      min-height: 65px;
+    }
+
+    .featured-aside {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .stat-card {
+      background: radial-gradient(circle at top left, #262432 0, #14131a 50%, #050507 100%);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255,255,255,0.05);
+      padding: 12px 13px;
+      font-size: 11px;
+      color: var(--muted);
+      box-shadow: var(--shadow-subtle);
+    }
+
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 4px;
+    }
+
+    .stat-row strong {
+      font-size: 18px;
+      color: var(--accent);
+      font-family: "Playfair Display", serif;
+    }
+
+    .stat-row span {
+      font-size: 10px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .stat-caption {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .pill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 7px;
+    }
+
+    .pill {
+      font-size: 10px;
+      padding: 4px 8px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.16);
+      background: rgba(0,0,0,0.4);
+      color: var(--muted);
+    }
+
+    /* About + Contact */
+    .about-contact {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.9fr);
+      gap: 18px;
+      margin-bottom: 40px;
+    }
+
+    .about-card {
+      background: radial-gradient(circle at top left, #23232a 0, #111118 60%, #050507 100%);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255,255,255,0.05);
+      padding: 16px 16px 14px;
+      box-shadow: var(--shadow-subtle);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .about-card h3 {
+      font-size: 16px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .about-card p {
+      margin-bottom: 8px;
+    }
+
+    .about-highlight {
+      font-size: 25px;
+      font-family: "Playfair Display", serif;
+      margin-bottom: 8px;
+      color: #fdf5e4;
+    }
+
+    .about-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .about-pill {
+      font-size: 11px;
+      padding: 6px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(245,209,155,0.5);
+      background: rgba(0,0,0,0.4);
+      color: var(--muted);
+    }
+
+    .contact-card {
+      background: radial-gradient(circle at top left, #272330 0, #13111a 60%, #050507 100%);
+      border-radius: var(--radius-lg);
+      border: 1px solid rgba(255,255,255,0.05);
+      padding: 16px 16px 14px;
+      box-shadow: var(--shadow-subtle);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .contact-title {
+      font-size: 14px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+
+    .contact-note {
+      font-size: 12px;
+      margin-bottom: 12px;
+    }
+
+    .social-links {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .social-link {
+      padding: 8px 11px;
+      border-radius: 999px;
+      border: 1px solid rgba(255,255,255,0.1);
+      background: rgba(0,0,0,0.5);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease, transform 0.15s ease;
+    }
+
+    .social-link:hover {
+      border-color: rgba(245,209,155,0.6);
+      background: rgba(12,12,18,0.95);
+      transform: translateY(-1px);
+    }
+
+    .social-label {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .social-label span {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .social-label strong {
+      font-size: 13px;
+    }
+
+    .social-cta {
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    .contact-detail {
+      margin-top: 8px;
+      font-size: 11px;
+    }
+
+    .contact-detail span {
+      color: var(--muted);
+    }
+
+    .contact-detail strong {
+      color: var(--accent);
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid rgba(255,255,255,0.06);
+      padding-top: 16px;
+      margin-top: 16px;
+      font-size: 11px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .footer-left {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .footer-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 999px;
+      background: radial-gradient(circle at 30% 30%, #fff, #f5d19b 60%, #b3823b 100%);
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      font-size: 11px;
+    }
+
+    .footer-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Responsive */
+    @media (max-width: 880px) {
+      .hero {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .featured {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .about-contact {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+
+    @media (max-width: 720px) {
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+      }
+      .header-actions {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .collection-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 540px) {
+      .page {
+        padding: 18px 16px 40px;
+      }
+      .collection-grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+      .hero {
+        padding: 18px 14px 16px;
+      }
+      .featured-main,
+      .about-card,
+      .contact-card {
+        padding: 14px 12px;
+      }
+      .featured-gallery {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- Top bar -->
+    <div class="top-bar">
+      <div class="top-dot"></div>
+      <span>New launch: Oval moissanite engagement rings now available.</span>
+      <span class="top-pill">Worldwide Shipping</span>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div class="brand">
+        <div class="brand-mark">
+          <span>A</span>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">Achala Jewellery</div>
+          <div class="brand-tagline">Luxury &amp; Minimal</div>
+        </div>
+      </div>
+      <div class="header-actions">
+        <div class="header-pill">
+          <div class="header-dot"></div>
+          <span>Handcrafted • Hallmarked • Secure</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="hero-left">
+        <div class="hero-subtitle">Fine jewellery for everyday elegance</div>
+        <h1 class="hero-title">
+          Timeless <span>rings &amp; necklaces</span><br>
+          with modern minimal luxury.
+        </h1>
+        <p class="hero-text">
+          Achala Jewellery crafts delicate 925 silver and 10K/14K/18K gold designs
+          with moissanite &amp; lab-grown diamonds – created to shine subtly, every day.
+        </p>
+
+        <div class="hero-badges">
+          <div class="hero-badge">
+            <strong>925 Silver &amp; Gold</strong> hallmarked metals
+          </div>
+          <div class="hero-badge">
+            <strong>Moissanite</strong> &amp; lab-grown brilliance
+          </div>
+          <div class="hero-badge">
+            <strong>Worldwide</strong> tracked shipping
+          </div>
+        </div>
+
+        <div class="hero-cta-row">
+          <!-- TODO: Replace # with your Etsy shop link -->
+          <a href="#" class="btn-primary">
+            Shop on Etsy →
+          </a>
+          <!-- TODO: Replace # with your Instagram link -->
+          <a href="#" class="btn-ghost">
+            <span class="icon">⧉</span>
+            View Instagram lookbook
+          </a>
+        </div>
+
+        <p class="hero-note">
+          <strong>Custom orders welcome.</strong> Share your ring size, metal colour &amp; stone preference – we’ll craft it just for you.
+        </p>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <div>Featured piece</div>
+            <div class="hero-card-chip">
+              <div class="hero-card-chip-dot"></div>
+              <span>Made to order • 7–14 days</span>
+            </div>
+          </div>
+
+          <div class="hero-product-frame">
+            <div class="hero-product-highlight"></div>
+            <div class="hero-ring-placeholder">
+              <div class="hero-ring-gem"></div>
+              <div class="hero-ring-info">
+                <div class="hero-ring-name">Oval Halo Moissanite Ring</div>
+                <div class="hero-ring-meta">
+                  10K / 14K / 18K • Rose / Yellow / White<br>
+                  Lab-grown brilliance, everyday wear
+                </div>
+                <div class="hero-ring-price">From ₹ — / $ — (update with your price)</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-card-footer">
+            <div class="hero-mini-metrics">
+              <div class="hero-mini-metric">
+                <strong>3+</strong>
+                <span>Metal Colors</span>
+              </div>
+              <div class="hero-mini-metric">
+                <strong>925+</strong>
+                <span>Silver Base</span>
+              </div>
+            </div>
+            <div class="hero-secure">
+              <div class="hero-secure-badge">✓</div>
+              <span>Secure payments via Etsy &amp; buyer protection.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collections -->
+    <section class="collections" id="collections">
+      <div class="section-header">
+        <div class="section-title">Collections</div>
+        <div class="section-subtitle">Mix &amp; match pieces to create your own luxury &amp; minimal stack.</div>
+      </div>
+
+      <div class="collection-grid">
+        <div class="collection-card">
+          <div class="collection-label">01 • rings</div>
+          <div class="collection-name">Signature Moissanite Rings</div>
+          <div class="collection-text">
+            Delicate solitaires, halos and vintage-inspired bands in 10K/14K/18K gold and 925 silver – crafted for proposals and everyday elegance.
+          </div>
+          <div class="collection-tag">
+            <div class="collection-tag-dot"></div>
+            Add your ring photos here
+          </div>
+          <div class="collection-placeholder">
+            Replace this box with<br>
+            your best ring product photo.
+          </div>
+        </div>
+
+        <div class="collection-card">
+          <div class="collection-label">02 • necklaces</div>
+          <div class="collection-name">Minimal Pendant Necklaces</div>
+          <div class="collection-text">
+            Clean lines, oval stones and soft sparkle designed to sit close to the heart – perfect as gifts or everyday layering pieces.
+          </div>
+          <div class="collection-tag">
+            <div class="collection-tag-dot"></div>
+            Add necklace photos here
+          </div>
+          <div class="collection-placeholder">
+            Replace this box with<br>
+            your necklace close-up.
+          </div>
+        </div>
+
+        <div class="collection-card">
+          <div class="collection-label">03 • made for you</div>
+          <div class="collection-name">Custom &amp; Bridal Orders</div>
+          <div class="collection-text">
+            Choose your metal, stone shape, size &amp; finish. We’ll guide you through the process and craft a piece that’s truly yours.
+          </div>
+          <div class="collection-tag">
+            <div class="collection-tag-dot"></div>
+            Show custom order examples
+          </div>
+          <div class="collection-placeholder">
+            Use this space for<br>
+            before/after or custom designs.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured products / stats -->
+    <section class="featured" id="featured">
+      <div class="featured-main">
+        <div class="featured-header">
+          <div>
+            <div class="featured-kicker">Featured selection</div>
+            <div class="featured-title">Everyday luxury you don’t have to take off.</div>
+          </div>
+        </div>
+        <p class="featured-text">
+          Each Achala piece is designed to be light, comfortable and durable. We work with moissanite and lab-grown diamonds for
+          high sparkle and conscious luxury – available in rose, yellow and white gold tones.
+        </p>
+
+        <div class="featured-gallery">
+          <div class="featured-photo-main">
+            Main hero photo – place your best lifestyle image here (model wearing ring or necklace).
+          </div>
+          <div style="display:flex;flex-direction:column;gap:8px;">
+            <div class="featured-photo-side">
+              Close-up detail shot – stone and prongs.
+            </div>
+            <div class="featured-photo-stack">
+              Stacked rings / layered necklaces shot.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="featured-aside">
+        <div class="stat-card">
+          <div class="stat-row">
+            <strong>3</strong>
+            <span>Gold Colours</span>
+          </div>
+          <div class="stat-caption">
+            Choose rose, yellow or white gold tones in 10K / 14K / 18K – tailored to your personal style and skin tone.
+          </div>
+          <div class="pill-list">
+            <div class="pill">10K Gold</div>
+            <div class="pill">14K Gold</div>
+            <div class="pill">18K Gold</div>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-row">
+            <strong>925</strong>
+            <span>Silver Base</span>
+          </div>
+          <div class="stat-caption">
+            Solid 925 sterling silver base for durability, finished with high-polish shine and secure stone settings.
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-row">
+            <strong>Worldwide</strong>
+            <span>Shipping</span>
+          </div>
+          <div class="stat-caption">
+            We ship globally with tracking via Etsy. Want to confirm delivery time to your country? Send us a quick message.
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- About & Contact -->
+    <section class="about-contact" id="about">
+      <div class="about-card">
+        <h3>About achala jewellery</h3>
+        <div class="about-highlight">
+          Crafted to feel like a second skin,
+          designed to look like forever.
+        </div>
+        <p>
+          Achala Jewellery was born from a love for clean lines and quiet luxury. We specialise in minimal jewellery that still
+          feels special – the kind of ring or necklace you reach for every single day.
+        </p>
+        <p>
+          We use 925 silver and 10K/14K/18K gold paired with moissanite and lab-grown stones so you can enjoy fine-jewellery looks
+          at a more accessible price point.
+        </p>
+        <div class="about-grid">
+          <div class="about-pill">Luxury &amp; minimal aesthetic</div>
+          <div class="about-pill">Custom sizing &amp; length</div>
+          <div class="about-pill">Thoughtful packaging</div>
+          <div class="about-pill">Perfect for gifting</div>
+        </div>
+      </div>
+
+      <div class="contact-card" id="contact">
+        <div class="contact-title">Get in touch</div>
+        <div class="contact-note">
+          For size questions, custom designs or bulk gifting orders, message us on Etsy or Instagram and we’ll respond as soon as possible.
+        </div>
+
+        <div class="social-links">
+          <!-- TODO: Replace # with your real Etsy link -->
+          <a href="#" class="social-link">
+            <div class="social-label">
+              <span>Etsy shop</span>
+              <strong>@AchalaJewellery</strong>
+            </div>
+            <div class="social-cta">Shop now</div>
+          </a>
+
+          <!-- TODO: Replace # with your real Instagram link -->
+          <a href="#" class="social-link">
+            <div class="social-label">
+              <span>Instagram</span>
+              <strong>@achala.jewellery</strong>
+            </div>
+            <div class="social-cta">Follow</div>
+          </a>
+        </div>
+
+        <div class="contact-detail">
+          <span>Email: </span><strong>youremail@example.com</strong><br>
+          <span>Location: </span><strong>Based in India • Shipping worldwide</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="footer-left">
+        <div class="footer-dot"></div>
+        <span>© <span id="year"></span> Achala Jewellery. All rights reserved.</span>
+      </div>
+      <div class="footer-links">
+        <a href="#collections">Collections</a>
+        <a href="#featured">Featured</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Auto update year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
